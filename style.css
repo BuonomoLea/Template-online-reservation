@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow-y: scroll;
+}
+
+.container-row {
+    height: 90vh;
+}
+.ligne-titre {
+    height: auto;
+}
+.line {
+    line-height: 3;
+}
+.line2 {
+    line-height: 1.8;
+}
+.pointer {
+    cursor: pointer;
+}
+.padding-s {
+    padding-top: .8rem;
+    padding-bottom: .4rem;
+}
+.padding-m {
+    padding: 1rem;
+}
+.visible {
+    overflow: visible;
+}
+video {
+    max-width: 55%;
+    text-align: center;
+    position: relative;
+}
+figure {
+    padding: 5px 0 5px 0;
+    border: solid 1px lightgray;
+    border-radius: 14px;
+}
+.video {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    color: black;
+    font-size: 1rem;
+}
+.img {
+    max-width: 60%;
+}
+img:hover {
+    cursor: pointer;
+    transition: transform 0.5s;
+    transform: scale(1.1);
+}
